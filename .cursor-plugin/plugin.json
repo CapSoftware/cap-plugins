@@ -1,7 +1,7 @@
 {
   "name": "cap",
   "version": "1.0.0",
-  "description": "Record and export your screen with the Cap CLI, and find your Cap recordings, share links, summaries and transcripts from your agent.",
+  "description": "Record your screen with the Cap CLI, and manage your Cap recordings, transcripts, comments, folders and uploads from your agent.",
   "author": {
     "name": "Cap Software"
   },

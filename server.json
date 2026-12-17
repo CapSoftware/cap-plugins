@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "so.cap/cap",
   "title": "Cap",
-  "description": "Find your Cap screen recordings, get share links, and read summaries and transcripts.",
+  "description": "Manage your Cap recordings: search, transcripts, comments, folders, sharing and uploads.",
   "version": "1.0.0",
   "websiteUrl": "https://cap.so/agents",
   "repository": {

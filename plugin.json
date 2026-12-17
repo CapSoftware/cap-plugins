@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cap",
   "version": "1.0.0",
-  "description": "Record and export your screen with the Cap CLI, and find your Cap recordings, share links, summaries and transcripts from your agent.",
+  "description": "Record your screen with the Cap CLI, and manage your Cap recordings, transcripts, comments, folders and uploads from your agent.",
   "author": {
     "name": "Cap Software",
     "url": "https://cap.so"
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Cap",
         "shortDescription": "Your Cap screen recordings",
-        "longDescription": "Find your Cap screen recordings by title, check their status, get share links, and read summaries and timestamped transcripts. The included skill teaches your agent the cap command that comes with Cap Desktop, so it can also record, export and upload on your computer.",
+        "longDescription": "Search and read your Cap recordings, transcripts, summaries and comments. Comment, rename, share, organize, upload and process recordings, with the permissions you choose when you connect. The included skill teaches your agent the cap command that comes with Cap Desktop, so it can also record, export and upload on your computer.",
         "developerName": "Cap Software",
         "category": "Productivity",
         "capabilities": [

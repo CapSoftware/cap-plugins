@@ -2,7 +2,7 @@
 
 Cap is an open source screen recorder (https://cap.so). This plugin gives your coding agent two things:
 
-- **The Cap connection.** A hosted MCP server at `https://cap.so/api/mcp`. Your agent can find your recordings by title, check their status, get share links, and read summaries and timestamped transcripts. You sign in to Cap in your browser the first time it is used. It only reads your library.
+- **The Cap connection.** A hosted MCP server at `https://cap.so/api/mcp`. Your agent can search and read your recordings, transcripts, summaries and comments, and, with the permissions you choose when you sign in, comment, rename, share, organize, upload and process them. You sign in to Cap in your browser the first time it is used. Deleting recordings and managing your organization are off unless you turn them on.
 - **The `cap` skill.** It teaches your agent the `cap` command that comes with Cap Desktop, so it can record your screen, export and upload projects, and manage your library from the terminal.
 
 One folder works in Claude Code, Codex, Grok Build, Antigravity, Gemini CLI, GitHub Copilot, VS Code and Cursor.
@@ -59,7 +59,7 @@ Any other MCP client: add `https://cap.so/api/mcp` as a remote (Streamable HTTP)
 
 ## Record and edit on your computer (optional)
 
-The hosted server only reads your library. To let an agent record and edit on your own computer, install [Cap Desktop](https://cap.so/download), then add the local server that ships with it:
+The hosted server works with your Cap library in the cloud. To let an agent record and edit on your own computer, install [Cap Desktop](https://cap.so/download), then add the local server that ships with it:
 
 ```sh
 cap agents install --target claude --component mcp
