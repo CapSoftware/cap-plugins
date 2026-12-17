@@ -107,7 +107,7 @@ if command -v claude > /dev/null; then
     claude plugin validate --strict --profile directory .claude-plugin/plugin.json
   run "claude plugin validate --strict --profile directory (claude/)" \
     claude plugin validate --strict --profile directory claude/.claude-plugin/plugin.json
-  run "claude/ skill matches root skill" cmp skills/cap/SKILL.md claude/skills/cap/SKILL.md
+  run "claude/ skill is derived from the root skill" sh -c 'python3 scripts/claude-skill.py >/dev/null && git diff --exit-code -- claude/skills/cap/SKILL.md'
   run "claude plugin validate --strict (marketplace)" claude plugin validate --strict .claude-plugin/marketplace.json
 else
   skip "claude plugin validate" "claude not installed"
