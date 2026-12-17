@@ -1,7 +1,7 @@
 {
   "name": "cap",
   "displayName": "Cap",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Record your screen with the Cap CLI, and manage your Cap recordings, transcripts, comments, folders and uploads from your agent.",
   "author": {
     "name": "Cap Software",
