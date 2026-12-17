@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "so.cap/cap",
+  "title": "Cap",
+  "description": "Find your Cap screen recordings, get share links, and read summaries and transcripts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://cap.so/agents",
+  "repository": {
+    "url": "https://github.com/CapSoftware/Cap",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cap.so/api/mcp"
+    }
+  ]
+}

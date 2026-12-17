@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cap",
+  "version": "1.0.0",
+  "description": "Record and export your screen with the Cap CLI, and find your Cap recordings, share links, summaries and transcripts from your agent.",
+  "author": {
+    "name": "Cap Software",
+    "url": "https://cap.so"
+  },
+  "homepage": "https://cap.so/agents",
+  "repository": "https://github.com/CapSoftware/cap-plugins",
+  "license": "MIT",
+  "keywords": [
+    "cap",
+    "screen-recording",
+    "video",
+    "transcripts",
+    "recording"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cap",
+        "shortDescription": "Your Cap screen recordings",
+        "longDescription": "Find your Cap screen recordings by title, check their status, get share links, and read summaries and timestamped transcripts. The included skill teaches your agent the cap command that comes with Cap Desktop, so it can also record, export and upload on your computer.",
+        "developerName": "Cap Software",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://cap.so/agents",
+        "privacyPolicyURL": "https://cap.so/privacy",
+        "termsOfServiceURL": "https://cap.so/terms",
+        "defaultPrompt": [
+          "Find my latest Cap recording and give me its share link.",
+          "Summarize the transcript of my most recent Cap.",
+          "List my Cap recordings from this week."
+        ],
+        "brandColor": "#4785FF",
+        "composerIcon": "./assets/logo-128.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

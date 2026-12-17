@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cap",
+  "displayName": "Cap",
+  "version": "1.0.0",
+  "description": "Record and export your screen with the Cap CLI, and find your Cap recordings, share links, summaries and transcripts from your agent.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find my latest Cap recording and give me its share link.",
+    "Summarize the transcript of my most recent Cap.",
+    "List my Cap recordings from this week."
+  ],
+  "author": {
+    "name": "Cap Software",
+    "url": "https://cap.so"
+  },
+  "homepage": "https://cap.so/agents",
+  "repository": "https://github.com/CapSoftware/cap-plugins",
+  "license": "MIT",
+  "keywords": ["cap", "screen-recording", "video", "transcripts", "recording"]
+}

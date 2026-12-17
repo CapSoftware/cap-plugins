@@ -1,0 +1,12 @@
+{
+  "name": "cap",
+  "version": "1.0.0",
+  "description": "Record and export your screen with the Cap CLI, and find your Cap recordings, share links, summaries and transcripts from your agent.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "cap": {
+      "type": "http",
+      "url": "https://cap.so/api/mcp"
+    }
+  }
+}

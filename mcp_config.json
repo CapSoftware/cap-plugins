@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "cap": {
+      "url": "https://cap.so/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "cap",
+  "version": "1.0.0",
+  "description": "Record and export your screen with the Cap CLI, and find your Cap recordings, share links, summaries and transcripts from your agent.",
+  "author": {
+    "name": "Cap Software"
+  },
+  "homepage": "https://cap.so/agents",
+  "repository": "https://github.com/CapSoftware/cap-plugins",
+  "license": "MIT",
+  "keywords": ["cap", "screen-recording", "video", "transcripts", "recording"],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
