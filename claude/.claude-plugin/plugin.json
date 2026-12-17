@@ -1,0 +1,25 @@
+{
+  "name": "cap",
+  "displayName": "Cap",
+  "version": "1.0.0",
+  "description": "Record your screen with the Cap CLI, and manage your Cap recordings, transcripts, comments, folders and uploads from your agent.",
+  "author": {
+    "name": "Cap Software",
+    "url": "https://cap.so"
+  },
+  "homepage": "https://cap.so/agents",
+  "repository": "https://github.com/CapSoftware/cap-plugins",
+  "license": "MIT",
+  "keywords": [
+    "cap",
+    "screen-recording",
+    "video",
+    "transcripts",
+    "recording"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://cap.so/agents",
+  "supportUrl": "https://cap.so/support",
+  "privacyPolicyUrl": "https://cap.so/privacy",
+  "termsOfServiceUrl": "https://cap.so/terms"
+}

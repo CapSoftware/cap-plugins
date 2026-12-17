@@ -105,6 +105,9 @@ if command -v claude > /dev/null; then
   run "claude plugin validate --strict (plugin)" claude plugin validate --strict .claude-plugin/plugin.json
   run "claude plugin validate --strict --profile directory" \
     claude plugin validate --strict --profile directory .claude-plugin/plugin.json
+  run "claude plugin validate --strict --profile directory (claude/)" \
+    claude plugin validate --strict --profile directory claude/.claude-plugin/plugin.json
+  run "claude/ skill matches root skill" cmp skills/cap/SKILL.md claude/skills/cap/SKILL.md
   run "claude plugin validate --strict (marketplace)" claude plugin validate --strict .claude-plugin/marketplace.json
 else
   skip "claude plugin validate" "claude not installed"

@@ -21,7 +21,9 @@ git -C "$cap_repo" show "$ref:$src" > "$tmp"
 mkdir -p "$(dirname "$dest")"
 mv "$tmp" "$dest"
 chmod 644 "$dest"
+mkdir -p "$root/claude/skills/cap"
+cp "$dest" "$root/claude/skills/cap/SKILL.md"
 
 commit=$(git -C "$cap_repo" rev-parse --short "$ref")
 echo "Copied $src from $ref ($commit) to skills/cap/SKILL.md"
-git -C "$root" diff --stat -- skills/cap/SKILL.md || true
+git -C "$root" diff --stat -- skills/cap/SKILL.md claude/skills/cap/SKILL.md || true
